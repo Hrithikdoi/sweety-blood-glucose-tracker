@@ -59,5 +59,8 @@ npm --prefix server test        # unit tests for validation, statistics and date
 - Charts, pagination, httpOnly-cookie auth, rate limiting on login, migrations (e.g. node-pg-migrate).
 - Per-user timezone support.
 
-## Screenshots
-_Add screenshots or the screen recording link here after running the app._
+## Demo Video
+
+Watch the application demonstration:
+
+[Watch Sweety Demo Video](https://github.com/Hrithikdoi/sweety-blood-glucose-tracker/blob/main/demo.mp4)
